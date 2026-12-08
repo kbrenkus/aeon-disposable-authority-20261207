@@ -1,0 +1,1 @@
+SYNTHETIC TEST ONLY: app authority gate control line
